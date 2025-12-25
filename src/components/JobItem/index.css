@@ -1,0 +1,141 @@
+.job-list {
+  background-color: #272727;
+  height: auto;
+  width: 95%;
+  list-style: none;
+  margin-left: 0px;
+  border-radius: 10px;
+  margin-bottom: 1vh;
+  padding: 15px;
+}
+.job-logo-container {
+  height: 30%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.rating-card {
+  height: 3vh;
+  width: 4vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.employmenttype-card {
+  height: 5vh;
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.location-card {
+  height: 5vh;
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-right: 1vw;
+}
+.job-heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 120%;
+  text-decoration: none;
+}
+.job-list-logo {
+  height: 13vh;
+  margin-right: 2vw;
+}
+.job-list-paragraph {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 100%;
+  text-decoration: none;
+}
+.job-info {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 1vw;
+  padding-right: 1vw;
+}
+.details-card {
+  height: 100%;
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.job-hr-line {
+  border-style: solid;
+  border-width: 1.5px;
+  width: 100%;
+}
+.paragraph {
+  line-height: 1.8;
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .job-heading {
+    font-size: 160%;
+  }
+  .rating-card {
+    width: 5vw;
+  }
+  .job-list-paragraph {
+    font-size: 160%;
+  }
+  .details-card {
+    width: 40vw;
+  }
+  .employmenttype-card {
+    width: 50%;
+  }
+  .location-card {
+    width: 30%;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .job-heading {
+    font-size: 200%;
+  }
+  .rating-card {
+    width: 5vw;
+  }
+  .details-card {
+    width: 50%;
+  }
+  .employmenttype-card {
+    width: 50%;
+  }
+  .location-card {
+    width: 25%;
+  }
+  .job-list-paragraph {
+    font-size: 150%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .rating-card {
+    width: 10vw;
+  }
+  .job-heading {
+    font-size: 150%;
+  }
+  .job-list-paragraph {
+    font-size: 150%;
+  }
+  .details-card {
+    width: 70%;
+  }
+  .employmenttype-card {
+    width: 60%;
+  }
+  .location-card {
+    width: 40%;
+  }
+  .paragraph-info {
+    font-size: 120%;
+  }
+}

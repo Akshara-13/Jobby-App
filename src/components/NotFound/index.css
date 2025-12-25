@@ -1,0 +1,30 @@
+.notfound-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+.notfound-img {
+  height: 30%;
+}
+.notfound-heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 200%;
+}
+.notfound-paragraph {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 100%;
+}
+@media screen and (max-width:567px){
+  .notfound-container{
+    font-size: 80%;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    text-align: center;
+  }
+}

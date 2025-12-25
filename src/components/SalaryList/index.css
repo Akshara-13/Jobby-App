@@ -1,0 +1,26 @@
+.radio-list-ele {
+  color: red;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1vh;
+}
+.radio-label {
+  color: white;
+  margin-left:0.1vw;
+  font-size: 100%;
+}
+.radio {
+  height: 2vh;
+  width: 2vw;
+}
+.radio-heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 100%;
+}
+@media screen and (min-width: 991px) and (max-width: 1119px) {
+  .radio-list-ele {
+    margin-bottom: 0.5px;
+  }
+}

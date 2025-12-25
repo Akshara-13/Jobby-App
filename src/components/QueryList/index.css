@@ -1,0 +1,28 @@
+.list-ele {
+  color: red;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin-bottom:1vh;
+}
+.label {
+  color: white;
+  font-family: 'roboto';
+  margin-left: 0.1vw;
+  font-size: 100%;
+}
+.checkbox {
+  height: 2vh;
+  width: 2vw;
+}
+@media screen and (min-width: 991px) and (max-width: 1119px) {
+  .list-ele {
+    margin-bottom: 0.2px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  
+  .label {
+    font-size: 80%;
+  }
+}

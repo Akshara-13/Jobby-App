@@ -1,0 +1,268 @@
+.container {
+  height: 100vh;
+  width: 100vw;
+}
+.success-container {
+  height: 90vh;
+  width: 100vw;
+  background-color: black;
+  padding-left: 3vw;
+  padding-top: 5vh;
+  overflow-y: auto;
+}
+.job-details-card {
+  height: auto;
+  width: 90vw;
+  padding: 3%;
+  background-color: rgb(43, 40, 40);
+  border-radius: 10px;
+}
+.job-info-card {
+  height: 15vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.job-details-image {
+  height: 100%;
+  margin-right: 1vw;
+}
+.card-job-details {
+  height: 100%;
+}
+.job-details-heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 120%;
+  text-decoration: none;
+}
+.rating-details-card {
+  height: 3vh;
+  width: 4vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.job-details-list-paragraph {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 100%;
+  text-decoration: none;
+}
+.job-details-hr-line {
+  border-style: solid;
+  border-width: 1.5px;
+  width: 100%;
+}
+.details-job-card {
+  height: 100%;
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.job-details-card-info {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 1vw;
+  padding-right: 1vw;
+}
+.card {
+  height: 5vh;
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.paragraph-element {
+  line-height: 1.8;
+}
+.heading-element {
+  font-size: 150%;
+}
+.skills-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  padding: 0px;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+.skill-list-element {
+  height: 10vh;
+  width: 13vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-right: 1vw;
+  margin-bottom: 1vh;
+}
+.skill-image {
+  height: 10vh;
+}
+.description-card {
+  height: 100%;
+  width: 100;
+  display: flex;
+}
+.description-image {
+  height: 25vh;
+}
+.description-paragraph {
+  line-height: 1.8;
+}
+.similar-job-conatiner {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0px;
+}
+.failure-container {
+  height: 100vh;
+  width: 100vw;
+}
+.failure-image {
+  height: 30vh;
+}
+.failure-card {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  background-color: #202020;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.failure-btn {
+  width: 8vw;
+  height: 5vh;
+  background-color: rgb(87, 87, 247);
+  border-width: 0px;
+  border-radius: 5px;
+  color: white;
+}
+.job-loading-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  background-color: #202020;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .job-details-heading {
+    font-size: 160%;
+  }
+  .failure-btn {
+    width: 15vw;
+    font-size: 120%;
+  }
+  .job-info-card {
+    height: 10vh;
+  }
+  .details-job-card {
+    width: 40vw;
+  }
+  .rating-details-card {
+    width: 5vw;
+  }
+  .job-details-list-paragraph {
+    font-size: 160%;
+  }
+  .skills-container {
+    height: 40vh;
+  }
+  .skill-list-element {
+    width: 40vw;
+  }
+  .description-image {
+    height: auto;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .job-details-card {
+    font-size: 200%;
+  }
+  .job-info-card {
+    height: 15vh;
+  }
+  .details-job-card {
+    width: 50vw;
+  }
+
+  .rating-details-card {
+    width: 5vw;
+  }
+  .job-details-list-paragraph {
+    font-size: 80%;
+  }
+  .job-details-heading {
+    font-size: 70%;
+  }
+  .skills-container {
+    height: 30vh;
+  }
+  .skill-list-element {
+    width: 25vw;
+  }
+  .skill-image {
+    height: 8vh;
+  }
+  .paragraph {
+    line-height: 1.5;
+  }
+  .description-image {
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .description-card {
+    flex-direction: column;
+  }
+  .failure-btn {
+    width: 20vw;
+  }
+  .details-job-card {
+    width: 60vw;
+  }
+  .rating-details-card {
+    width: 10vw;
+  }
+  .job-info-card {
+    height: 12vh;
+  }
+  .job-details-heading {
+    font-size: 150%;
+  }
+  .job-details-list-paragraph {
+    font-size: 150%;
+  }
+  .job-details-image {
+    margin-right: 3vw;
+  }
+  .skill-list-element {
+    width: 40vw;
+  }
+  .skill-heading {
+    font-size: 80%;
+  }
+  .skill-image {
+    height: 80%;
+  }
+  .paragraph {
+    line-height: 1.5;
+  }
+  .description-image {
+    height: auto;
+  }
+  .similar-job-conatiner {
+    flex-wrap: nowrap;
+    flex-direction: column;
+  }
+}

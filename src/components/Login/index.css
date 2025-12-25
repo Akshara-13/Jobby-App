@@ -1,0 +1,146 @@
+.login-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+.login-card {
+  height: 70vh;
+  width: 38%;
+  background-color: #272727;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+  padding-top: 5vh;
+  padding-bottom: 5vh;
+}
+.form-container {
+  height: 60vh;
+  width: 90%;
+  padding-left: 3vw;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+}
+.error-paragraph {
+  color: red;
+  font-family: 'Roboto';
+  font-size: 100%;
+}
+.input {
+  height: 10vh;
+  width: 100%;
+  background-color: transparent;
+  border-color: #2c364c;
+  border-width: 2px;
+  border-style: solid;
+  color: rgb(253, 246, 246);
+  padding-left: 1vw;
+  border-radius: 5px;
+  font-size: 100%;
+}
+.login-btn {
+  height: 10vh;
+  border-width: 0px;
+  width: 90%;
+  background-color: #6366f1;
+  text-align: center;
+  color: white;
+  font-size: 100%;
+  border-radius: 10px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.img-card {
+  height: 7vh;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3vh;
+}
+.input-card {
+  height: 13vh;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2vh;
+}
+.label-ele {
+  font-family: 'Roboto';
+  color: hsl(210, 40%, 98%);
+  font-size: 100%;
+  font-weight: bold;
+  margin-bottom: 1vh;
+}
+.login-img {
+  height: 7vh;
+}
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .login-card {
+    height: 65%;
+    width: 80%;
+  }
+  .form-container {
+    height: 70%;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .login-card {
+    height: 60vh;
+    width: 75%;
+  }
+  .form-container {
+    height: 75%;
+  }
+  .input-card {
+    height: 10vh;
+    width: 90%;
+  }
+  .input {
+    font-size: 130%;
+  }
+  .login-btn {
+    font-size: 200%;
+  }
+  .label-ele {
+    font-size: 130%;
+  }
+  .error-paragraph {
+    font-size: 130%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .login-card {
+    height: 60vh;
+    width: 85vw;
+  }
+  .form-container {
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+  }
+  .input-card {
+    height: 10vh;
+    width: 70vw;
+  }
+  .input {
+    width: 100%;
+    font-size: 80%;
+  }
+  .label-ele {
+    font-size: 80%;
+  }
+  .login-img {
+    height: 5vh;
+  }
+  .login-btn {
+    width: 70vw;
+    font-size: 80%;
+  }
+  .error-paragraph {
+    font-size: 80%;
+  }
+}
